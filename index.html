@@ -3,146 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mattia, social media strategist</title>
-<meta name="claude:search" content="Portfolio website for Mattia, a social media strategist, with impact numbers, case studies, expertise and contact details. Cartoon Y2K and early-internet design with an eye over the i that follows the pointer. The figures and case studies are illustrative.">
-<meta name="description" content="Mattia is a social media strategist: content strategy, audience growth and creative direction.">
-<meta name="theme-color" content="#eceefa">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='white' stroke='%23181238' stroke-width='6'/%3E%3Ccircle cx='38' cy='34' r='12' fill='%23181238'/%3E%3Ccircle cx='42' cy='29' r='4' fill='white'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<title>Mattia, social media strategist and content creator</title>
+<meta name="claude:search" content="Scroll-animated portfolio website for Mattia, a social media strategist and content creator. A 3D phone turns as you scroll, with translucent charts, big impact numbers, case studies and contact details on a dark stage. The figures and case studies are illustrative.">
+<meta name="description" content="Mattia is a social media strategist and content creator.">
+<meta name="theme-color" content="#07070a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307070a'/%3E%3Cpath d='M12 48V16l20 22 20-22v32' fill='none' stroke='%23ff6a2b' stroke-width='8' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="bg" aria-hidden="true"></div>
+<canvas id="stage" aria-hidden="true"></canvas>
 
-<header class="bar">
-  <a class="mark" href="#top" aria-label="Mattia, back to top">
-    <span class="eye eye--mini" data-eye><span class="pupil"></span></span>Mattia
-  </a>
-  <nav aria-label="Sections">
-    <a href="#about">About</a><a href="#numbers">Numbers</a><a href="#work">Work</a><a href="#expertise">Skills</a>
-  </nav>
-  <button type="button" class="sound" data-sound aria-label="Sound effects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 9q2 3 0 6M19 6q4 6 0 12"/><path class="x" d="M16 9l5 6M21 9l-5 6"/></svg></button>
-  <a class="btn btn--small" href="#contact">Get in touch</a>
+<header class="nav">
+  <a class="logo" href="#top">Mattia</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#numbers">Numbers</a><a href="#work">Work</a><a href="#skills">Skills</a></nav>
+  <div class="nav__end">
+    <button type="button" class="sound glass" data-sound aria-pressed="true" aria-label="Sound effects"><i></i><i></i><i></i><i></i></button>
+    <a class="btn btn--small" href="#contact">Get in touch</a>
+  </div>
 </header>
+<div class="progress" aria-hidden="true"><i></i></div>
 
 <main id="main">
-<section class="hero" id="top" aria-labelledby="name">
-  <p class="status"><span class="led" aria-hidden="true"></span><span data-availability>Open for new projects</span></p>
-
-  <h1 id="name" class="wordmark" aria-label="Mattia">
-    <span aria-hidden="true" class="l">M</span><span aria-hidden="true" class="l">a</span><span aria-hidden="true" class="l">t</span><span aria-hidden="true" class="l">t</span><span aria-hidden="true" class="l l--i">ı<span class="eye eye--hero" data-eye data-blink><span class="pupil"></span><span class="lid"></span></span></span><span aria-hidden="true" class="l">a</span>
-  </h1>
-
-  <div class="hero__grid">
-    <div class="hero__copy">
-      <p class="hero__role">Social media strategist. I work out why people stop scrolling, then build content around it.</p>
-      <p class="hero__intro">I plan formats, direct the creative and read the numbers for brands that want attention they can measure.</p>
-      <p class="hero__cta">
-        <a class="btn" href="#work">See the work</a>
-        <a class="btn btn--ghost" href="#contact">Start a conversation</a>
-      </p>
+<section class="hero" id="top" data-pose="hero">
+  <h1 class="giant" aria-label="Mattia"><span aria-hidden="true">MATTIA</span></h1>
+  <div class="hero__foot">
+    <div>
+      <p class="hero__role" data-split>Social media strategist and content creator.</p>
+      <p class="lead">I work out why people stop scrolling, then make content around it.</p>
     </div>
+    <div class="hero__cta">
+      <a class="btn" href="#work">See the work</a>
+      <a class="btn btn--glass glass" href="#contact">Start a conversation</a>
+    </div>
+  </div>
+</section>
 
-    <figure class="win retention" data-drag>
-      <div class="win__bar" data-handle><span>retention.exe</span><span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-      <div class="win__body">
-        <svg viewBox="0 0 400 180" role="img" aria-label="Example retention curve of a 30 second video: a strong hook, a dip, then a payoff that brings viewers back.">
-          <g class="gridlines"><path d="M0 45H400M0 90H400M0 135H400"/></g>
-          <path class="curve-fill" data-fill></path>
-          <path class="curve" data-curve></path>
-          <line class="playhead" data-playhead y1="0" y2="180"></line>
-          <g data-face class="face"><circle r="15"/><circle class="f-eye" cx="-5" cy="-3" r="2.2"/><circle class="f-eye" cx="5" cy="-3" r="2.2"/><path class="f-mouth" data-mouth d="M-6 4Q0 10 6 4"/></g>
-        </svg>
-        <label class="sr-only" for="scrub">Scrub through the video, in seconds</label>
-        <input id="scrub" type="range" min="0" max="30" step="0.1" value="0">
-        <figcaption><b data-moment>Hook</b> <span data-tip>Open on the question, not the logo.</span></figcaption>
-        <p class="fine">Drag the slider.</p>
-      </div>
+<section class="about" id="about" data-pose="about">
+  <div class="col">
+    <h2 data-split>A good post is not luck.</h2>
+    <p class="lead reveal">It is a person, a moment and a reason to send it to a friend. My work starts with the audience: what they watch to the end, what they save, what they ignore.</p>
+    <ol class="steps">
+      <li class="glass reveal"><b>Listen</b><span>Comments, search, watch time. Who is already talking?</span></li>
+      <li class="glass reveal"><b>Frame</b><span>One position, a few pillars, a format with a hook.</span></li>
+      <li class="glass reveal"><b>Make</b><span>Direct, publish, reply, in the platform's own language.</span></li>
+      <li class="glass reveal"><b>Measure</b><span>Keep what holds attention. Cut the rest.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="numbers" id="numbers" data-pose="numbers">
+  <div class="pin">
+    <h2 class="sr-only">Impact in numbers</h2>
+    <div class="metric">
+      <p class="metric__num" data-num aria-live="polite">48M</p>
+      <p class="metric__label" data-label>People reached.</p>
+      <p class="lead" data-context></p>
+      <div class="dots" data-dots></div>
+      <p class="footnote">Figures are illustrative.</p>
+    </div>
+    <figure class="panel glass" data-panel>
+      <figcaption data-chart-title></figcaption>
+      <div class="plot" data-plot></div>
     </figure>
   </div>
 </section>
 
-<section class="about wrap" id="about" aria-labelledby="about-h">
-  <h2 id="about-h" class="about__statement">A good post is not luck. It is a <span class="chip chip--pink">person</span>, a <span class="chip chip--violet">moment</span> and a reason to <span class="chip chip--lime">send it to a friend</span>.</h2>
-  <div class="about__cols">
-    <p>My work starts with the audience: what they watch to the end, what they save, what they ignore. Each platform rewards different behaviour, so the same idea gets a different shape on each one.</p>
-    <p>From there I set the creative direction, turn it into formats a team can keep making, and tie the results to something the business cares about: visits, sign-ups, sales.</p>
-  </div>
-  <ol class="loop" aria-label="How a project runs">
-    <li><b>Listen</b><span>Comments, search, watch time. Who is already talking?</span></li>
-    <li><b>Frame</b><span>One position, a few pillars, a format with a hook.</span></li>
-    <li><b>Make</b><span>Direct, publish, reply. Fast and in the platform's own language.</span></li>
-    <li><b>Measure</b><span>Keep what holds attention. Cut the rest without sentiment.</span></li>
-  </ol>
-</section>
-
-<section class="numbers" id="numbers" aria-labelledby="num-h">
-  <div class="wrap">
-    <header class="numbers__head">
-      <h2 id="num-h">Attention, counted.</h2>
-    </header>
-    <dl class="stats" data-metrics></dl>
-    <p class="footnote">Figures are illustrative.</p>
+<section class="dash" id="dash" data-pose="dash">
+  <div class="pin">
+    <h2 data-split>Every number, at a glance.</h2>
+    <p class="lead">How I read a video: where it hooks, where people leave, what makes them send it.</p>
+    <figure class="widget glass w-ret" data-depth="1.2">
+      <figcaption>Retention, 30 second video <b data-ret-val></b></figcaption>
+      <div class="plot" data-retention></div>
+      <label class="sr-only" for="scrub">Scrub through the video, in seconds</label>
+      <input id="scrub" type="range" min="0" max="30" step="0.5" value="9">
+      <p data-moment></p>
+    </figure>
+    <figure class="widget glass w-don" data-depth="1.8"><figcaption>Where views come from</figcaption><div data-sources></div></figure>
+    <figure class="widget glass w-heat" data-depth=".8"><figcaption>Best time to post</figcaption><div class="heat" data-heat></div><p class="axis"><span>Mon</span><span>Sun</span></p></figure>
+    <figure class="widget glass w-sig" data-depth="2.3"><figcaption>Signals per 1,000 views</figcaption><div data-signals></div></figure>
   </div>
 </section>
 
-<section class="work wrap" id="work" aria-labelledby="work-h">
-  <header class="work__head">
-    <h2 id="work-h">Selected work</h2>
-    <p>Three case files. Click a phone to flip through the posts, or open a file for the full story.</p>
-  </header>
+<section class="work" id="work" data-pose="away">
+  <header class="work__head"><h2 data-split>Selected work.</h2><p class="lead reveal">Three case files. Scroll to stack them, open one for the full story.</p></header>
   <div data-projects></div>
   <p class="footnote">Case studies are illustrative concepts.</p>
 </section>
 
-<section class="expertise" id="expertise" aria-labelledby="exp-h">
-  <div class="wrap">
-    <h2 id="exp-h">What I do</h2>
-    <div class="desk">
-      <ul class="skills" data-skills></ul>
-      <div class="win preview" data-preview aria-live="polite">
-        <div class="win__bar"><span data-preview-file>strategy.txt</span><span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="win__body" data-preview-body></div>
-      </div>
-    </div>
-  </div>
+<section class="skills" id="skills" data-pose="away">
+  <div class="marquee" aria-hidden="true"><div data-marquee="1"></div></div>
+  <div class="marquee marquee--ghost" aria-hidden="true"><div data-marquee="-1"></div></div>
+  <h2 data-split>What I do.</h2>
+  <ul class="grid" data-skills></ul>
 </section>
 
-<section class="contact wrap" id="contact" aria-labelledby="contact-h">
-  <div class="eyes" aria-hidden="true">
-    <span class="eye eye--big" data-eye data-blink><span class="pupil"></span><span class="lid"></span></span>
-    <span class="eye eye--big" data-eye data-blink><span class="pupil"></span><span class="lid"></span></span>
-  </div>
-  <h2 id="contact-h">Got something people should see?</h2>
-  <p class="contact__lead">Tell me about the brand, the audience and what you want to change.</p>
-  <div class="email">
+<section class="contact" id="contact" data-pose="contact">
+  <h2 data-split>Got something people should see?</h2>
+  <p class="lead reveal">Tell me about the brand, the audience and what you want to change.</p>
+  <div class="mail glass reveal">
     <a data-email href="mailto:mattiapizzetti2@gmail.com">mattiapizzetti2@gmail.com</a>
     <button type="button" class="btn" data-copy>Copy email</button>
   </div>
+  <footer><p>Mattia, social media strategist and content creator. © <span data-year>2026</span></p><a href="#top">Back to top</a></footer>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="ticker" aria-hidden="true"><div class="ticker__run" data-ticker></div></div>
-  <div class="foot__row wrap">
-    <p>Mattia, social media strategist. © <span data-year>2026</span></p>
-    <p class="pixel">Best viewed with both eyes open</p>
-    <a href="#top">Back to top</a>
-  </div>
-</footer>
-
-<dialog class="case win" data-case aria-labelledby="case-title">
-  <div class="win__bar"><span data-case-file>case.zip</span><button type="button" class="win__close" data-close aria-label="Close case file">×</button></div>
+<dialog class="case glass" data-case aria-labelledby="case-title">
+  <button type="button" class="case__close" data-close aria-label="Close case file">×</button>
   <div class="case__body" data-case-body></div>
 </dialog>
+<div class="tip glass" data-tip aria-hidden="true"></div>
+<div class="toast glass" role="status" data-toast></div>
+<noscript><p style="padding:40px">Turn on JavaScript to see the numbers and case studies.</p></noscript>
 
-<div class="tag" data-tag aria-hidden="true"></div>
-<div class="toast" role="status" data-toast></div>
-<noscript><p class="nojs">Turn on JavaScript to see the numbers, case studies and links.</p></noscript>
-
+<script src="vendor/three.min.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
 <script src="content.js"></script>
-<script src="art.js"></script>
+<script src="phone.js"></script>
 <script src="main.js"></script>
-<script src="fx.js"></script>
 </body>
 </html>
